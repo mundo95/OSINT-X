@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tool-X | The Apex Master Framework</title>
+  <meta name="description" content="Tool-X - The Apex Master Framework multi-platform security and OSINT tool manager (1000+ tools)." />
+  <meta property="og:title" content="Tool-X | The Apex Master Framework" />
+  <meta property="og:description" content="Tool-X - The Apex Master Framework multi-platform security and OSINT tool manager (1000+ tools)." />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <div class="terminal-window">
+    <header class="terminal-titlebar">
+      <div class="window-dots" aria-hidden="true">
+        <span class="dot red"></span>
+        <span class="dot yellow"></span>
+        <span class="dot green"></span>
+      </div>
+      <div id="titlebar-text" class="titlebar-text">toolx@master: ~ — Tool-X</div>
+      <button id="btn-home" class="titlebar-btn" type="button" title="Return to Main Menu">Main Menu</button>
+    </header>
+
+    <main id="terminal-body" class="terminal-body" tabindex="0"></main>
+
+    <form id="prompt-form" class="terminal-prompt-bar" autocomplete="off">
+      <label id="prompt-label" for="prompt-input" class="prompt-label">Select Option:</label>
+      <input
+        id="prompt-input"
+        class="prompt-input"
+        type="text"
+        spellcheck="false"
+        autocapitalize="off"
+        autocomplete="off"
+        autofocus
+        placeholder="Type command or ID (e.g. 01, 96, 97, F)..."
+      />
+      <button type="submit" class="prompt-submit">Enter ↵</button>
+    </form>
+  </div>
+
+  <script src="/app.js"></script>
+</body>
+</html>

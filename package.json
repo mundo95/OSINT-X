@@ -1,0 +1,16 @@
+{
+  "name": "tool-x",
+  "version": "2.0.0",
+  "description": "Tool-X - The Apex Master Framework Multi-Platform Tool Installer",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "dev": "node server.js",
+    "start": "node server.js",
+    "build": "node --check server.js && node --check public/app.js",
+    "lint": "node --check server.js && node --check public/app.js"
+  },
+  "dependencies": {
+    "express": "^5.3.0"
+  }
+}
